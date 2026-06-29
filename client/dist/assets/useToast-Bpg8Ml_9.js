@@ -1,0 +1,1 @@
+import{E as n}from"./index-DZ1cgwZu.js";const i=()=>{const{addToast:t,removeToast:o}=n();return{addToast:t,removeToast:o,toast:(s,r,a="info",e=3e3)=>{Math.random().toString(36).substring(2,9),t({title:s,message:r,type:a,duration:e})}}};export{i as u};

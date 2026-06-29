@@ -1,0 +1,1 @@
+import{j as n,t as a}from"./index-DZ1cgwZu.js";const d=({size:r="md",color:e="violet",className:o})=>{const s={sm:"w-4 h-4 border-2",md:"w-8 h-8 border-3",lg:"w-12 h-12 border-4"},t={violet:"border-aion-violet border-t-transparent",white:"border-white border-t-transparent"};return n.jsx("div",{className:a("rounded-full animate-spin",s[r],t[e],o)})};export{d as S};

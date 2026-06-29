@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  background: #000000;
+  color: #F5F5F0;
+  font-family: 'Inter', sans-serif;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Feed snap scroll */
+.feed-scroll {
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  height: 100dvh;
+  scrollbar-width: none;
+}
+.feed-scroll::-webkit-scrollbar { display: none; }
+.feed-item { scroll-snap-align: start; scroll-snap-stop: always; }
+
+/* Frosted glass */
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255,255,255,0.09);
+}
+.glass-dark {
+  background: rgba(5,5,5,0.92);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+.glass-violet {
+  background: rgba(123,92,245,0.10);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(123,92,245,0.25);
+}
+
+/* Custom scrollbar */
+.scroll-styled::-webkit-scrollbar { width: 3px; }
+.scroll-styled::-webkit-scrollbar-track { background: transparent; }
+.scroll-styled::-webkit-scrollbar-thumb { background: rgba(123,92,245,0.5); border-radius: 2px; }
+
+/* Orb glow */
+.orb {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #9B7FF7, #7B5CF5 50%, #3D2B9E);
+  box-shadow: 0 0 60px rgba(123,92,245,0.6), 0 0 120px rgba(123,92,245,0.2), inset 0 0 40px rgba(255,255,255,0.1);
+  position: relative;
+  animation: float 6s ease-in-out infinite;
+}
+.orb::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 1px solid rgba(123,92,245,0.3);
+  animation: orb-rotate 8s linear infinite;
+  border-top-color: rgba(123,92,245,0.8);
+}
+
+/* Shimmer skeleton */
+.skeleton {
+  background: linear-gradient(90deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.04) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+  border-radius: 8px;
+}
+
+/* Particle canvas */
+.particle-canvas { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+
+/* Violet cursor ring */
+.cursor-ring {
+  position: fixed;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid rgba(123,92,245,0.7);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.08s linear, width 0.2s, height 0.2s, background 0.2s;
+}
+
+/* Live badge pulse */
+.live-pulse {
+  animation: pulse-aurora 1.8s ease-in-out infinite;
+}
+
+/* Content card hover lift */
+.card-lift {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+
+/* Gradient text */
+.gradient-text-violet {
+  background: linear-gradient(135deg, #7B5CF5, #9B7FF7, #00E5A0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Perspective badge glow */
+.perspective-glow {
+  background: linear-gradient(135deg, rgba(245,166,35,0.15), rgba(123,92,245,0.15));
+  border: 1px solid rgba(245,166,35,0.3);
+}

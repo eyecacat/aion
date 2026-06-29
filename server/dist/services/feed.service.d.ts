@@ -1,0 +1,81 @@
+export declare class FeedService {
+    static getFeed(userId: string, page?: number, limit?: number, category?: string, lang?: string): Promise<{
+        items: {
+            isLiked: boolean;
+            isSaved: boolean;
+            isPerspective: boolean;
+            id: string;
+            language: string | null;
+            createdAt: Date;
+            creatorId: string;
+            title: string;
+            description: string | null;
+            videoUrl: string | null;
+            thumbnailUrl: string | null;
+            durationSeconds: number | null;
+            category: string | null;
+            aiContext: string | null;
+            isLiveInteractive: boolean | null;
+            status: "pending" | "approved" | "rejected" | "hidden";
+            approvedBy: string | null;
+            approvedAt: Date | null;
+            rejectionReason: string | null;
+            viewCount: number | null;
+            likeCount: number | null;
+            saveCount: number | null;
+            interactionCount: number | null;
+            tags: unknown;
+            perspectiveVector: unknown;
+            aiModerationScore: number | null;
+            creator: {
+                id: string;
+                username: string;
+                displayName: string | null;
+                avatarUrl: string | null;
+                bio: string | null;
+                role: "user" | "creator" | "admin" | "moderator";
+                perspectiveScore: number | null;
+                isVerified: boolean | null;
+                createdAt: Date;
+            };
+        }[];
+        nextPage: number | null;
+        total: number;
+    }>;
+    static getExplore(category?: string, search?: string, lang?: string): Promise<{
+        id: string;
+        language: string | null;
+        createdAt: Date;
+        creatorId: string;
+        title: string;
+        description: string | null;
+        videoUrl: string | null;
+        thumbnailUrl: string | null;
+        durationSeconds: number | null;
+        category: string | null;
+        aiContext: string | null;
+        isLiveInteractive: boolean | null;
+        status: "pending" | "approved" | "rejected" | "hidden";
+        approvedBy: string | null;
+        approvedAt: Date | null;
+        rejectionReason: string | null;
+        viewCount: number | null;
+        likeCount: number | null;
+        saveCount: number | null;
+        interactionCount: number | null;
+        tags: unknown;
+        perspectiveVector: unknown;
+        aiModerationScore: number | null;
+        creator: {
+            id: string;
+            username: string;
+            displayName: string | null;
+            avatarUrl: string | null;
+            bio: string | null;
+            role: "user" | "creator" | "admin" | "moderator";
+            perspectiveScore: number | null;
+            isVerified: boolean | null;
+            createdAt: Date;
+        };
+    }[]>;
+}

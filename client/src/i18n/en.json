@@ -1,0 +1,152 @@
+{
+  "welcome": {
+    "title": "Don't watch.",
+    "title2": "Live it.",
+    "subtitle": "The world's first AI-powered living content platform.",
+    "cta": "Start Exploring",
+    "login": "Sign In",
+    "language": "Language"
+  },
+  "intro": {
+    "slide1_title": "You're not just watching anymore.",
+    "slide1_body": "Every video talks back. With AI, you step inside the content.",
+    "slide2_title": "The algorithm that grows you.",
+    "slide2_body": "Other platforms trap you in a bubble. AION breaks it. By seeing opposing viewpoints, you actually start thinking.",
+    "slide3_title": "Your AI Twin is waiting.",
+    "slide3_body": "A personal AI that grows with you, knows you, and talks with you.",
+    "skip": "Skip",
+    "next": "Next",
+    "start": "Get Started"
+  },
+  "auth": {
+    "login_title": "Welcome back.",
+    "register_title": "Open the gates of your universe.",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "display_name": "Display name",
+    "login_btn": "Sign In",
+    "register_btn": "Create Account",
+    "no_account": "Don't have an account?",
+    "has_account": "Already have an account?",
+    "register_link": "Sign up",
+    "login_link": "Sign in",
+    "forgot": "Forgot password",
+    "logout": "Sign Out"
+  },
+  "onboarding": {
+    "style_title": "How do you experience things?",
+    "style_sub": "Select all that apply.",
+    "twin_title": "Name your AI Twin.",
+    "twin_sub": "It will grow with every interaction.",
+    "twin_placeholder": "Twin's name...",
+    "continue": "Continue",
+    "enter": "Enter AION"
+  },
+  "nav": {
+    "feed": "Home",
+    "explore": "Explore",
+    "create": "Create",
+    "universe": "Universe",
+    "connections": "Connections"
+  },
+  "feed": {
+    "live_interactive": "LIVE INTERACTIVE",
+    "perspective": "New Perspective",
+    "talking_to": "talking with",
+    "type_message": "Ask something...",
+    "voice": "Voice",
+    "no_more": "You've seen it all. Go to Explore.",
+    "loading": "Loading content..."
+  },
+  "explore": {
+    "title": "What do you want to experience?",
+    "search": "Search or discover...",
+    "trending": "Trending",
+    "learn": "Learn",
+    "play": "Play",
+    "world": "World",
+    "art": "Art",
+    "live_now": "Live Now"
+  },
+  "create": {
+    "title": "Share with the world",
+    "drop": "Drag & drop a video or browse",
+    "or": "or",
+    "url_input": "Paste a video URL",
+    "content_title": "Title",
+    "description": "Description (optional)",
+    "category": "Category",
+    "live_toggle": "Live Interaction",
+    "live_desc": "Viewers can talk to AI as you through LIVE",
+    "publish": "Publish",
+    "pending_notice": "Your content will go live after review.",
+    "success": "Content submitted for review!",
+    "mobile_notice": "Use desktop to create content."
+  },
+  "universe": {
+    "title": "Your Universe",
+    "twin_card": "Your AI Twin",
+    "talk_btn": "Talk with",
+    "interactions": "conversations",
+    "skills": "skills",
+    "connections": "connections",
+    "achievements": "Achievements",
+    "my_content": "My Content",
+    "no_content": "You haven't posted any content yet.",
+    "perspective_score": "Perspective Score"
+  },
+  "connections": {
+    "title": "Your Constellation",
+    "subtitle": "People you've experienced the world with.",
+    "shared": "shared experiences",
+    "no_connections": "No connections yet. Start a LIVE interaction!"
+  },
+  "admin": {
+    "title": "AION Admin Panel",
+    "dashboard": "Dashboard",
+    "content": "Content",
+    "users": "Users",
+    "reports": "Reports",
+    "stats": "Stats",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "approve": "Approve",
+    "reject": "Reject",
+    "ban": "Ban",
+    "unban": "Unban",
+    "reason_required": "Reason is required"
+  },
+  "errors": {
+    "required": "This field is required.",
+    "email_invalid": "Enter a valid email.",
+    "password_short": "Password must be at least 8 characters.",
+    "username_taken": "This username is taken.",
+    "email_taken": "This email is already registered.",
+    "login_failed": "Invalid email or password.",
+    "banned": "Your account has been banned.",
+    "network": "Connection error. Try again.",
+    "generic": "Something went wrong."
+  },
+  "achievements": {
+    "unlocked": "Achievement Unlocked!"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "account": "Account",
+    "delete_account": "Delete Account",
+    "save": "Save",
+    "saved": "Saved!"
+  },
+  "profile": {
+    "edit": "Edit Profile",
+    "followers": "followers",
+    "following": "following",
+    "posts": "posts"
+  }
+}

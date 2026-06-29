@@ -1,0 +1,152 @@
+{
+  "welcome": {
+    "title": "Videoları izleme.",
+    "title2": "İçinde yaşa.",
+    "subtitle": "Dünyanın ilk yapay zeka destekli yaşayan içerik platformu.",
+    "cta": "Keşfetmeye Başla",
+    "login": "Giriş Yap",
+    "language": "Dil"
+  },
+  "intro": {
+    "slide1_title": "Artık sadece izlemiyorsun.",
+    "slide1_body": "Her video seninle konuşuyor. AI sayesinde içeriklerin içine giriyorsun.",
+    "slide2_title": "Seni büyüten algoritma.",
+    "slide2_body": "Diğer platformlar seni hapise atar. AION seni büyütür. Zıt bakış açıları görerek gerçekten düşünmeye başlıyorsun.",
+    "slide3_title": "AI İkizin seni bekliyor.",
+    "slide3_body": "Seninle büyüyen, seni bilen, seninle konuşan kişisel yapay zeka varlığın.",
+    "skip": "Atla",
+    "next": "İleri",
+    "start": "Başla"
+  },
+  "auth": {
+    "login_title": "Tekrar hoşgeldin.",
+    "register_title": "Evrenin kapılarını aç.",
+    "email": "E-posta",
+    "password": "Şifre",
+    "username": "Kullanıcı adı",
+    "display_name": "Görünen isim",
+    "login_btn": "Giriş Yap",
+    "register_btn": "Hesap Oluştur",
+    "no_account": "Hesabın yok mu?",
+    "has_account": "Zaten hesabın var mı?",
+    "register_link": "Kayıt ol",
+    "login_link": "Giriş yap",
+    "forgot": "Şifremi unuttum",
+    "logout": "Çıkış Yap"
+  },
+  "onboarding": {
+    "style_title": "Nasıl deneyimlersin?",
+    "style_sub": "Birden fazla seçebilirsin.",
+    "twin_title": "AI İkizine isim ver.",
+    "twin_sub": "Her etkileşimde seninle büyüyecek.",
+    "twin_placeholder": "İkizinin adı...",
+    "continue": "Devam",
+    "enter": "AION'a Gir"
+  },
+  "nav": {
+    "feed": "Ana Sayfa",
+    "explore": "Keşfet",
+    "create": "Oluştur",
+    "universe": "Evren",
+    "connections": "Bağlantılar"
+  },
+  "feed": {
+    "live_interactive": "CANLI ETKİLEŞİM",
+    "perspective": "Farklı Bakış",
+    "talking_to": "ile konuşuyorsun",
+    "type_message": "Bir şey sor...",
+    "voice": "Sesli",
+    "no_more": "Hepsini gördün. Keşfet sekmesine git.",
+    "loading": "İçerikler yükleniyor..."
+  },
+  "explore": {
+    "title": "Ne deneyimlemek istiyorsun?",
+    "search": "Ara veya keşfet...",
+    "trending": "Trend",
+    "learn": "Öğren",
+    "play": "Oyna",
+    "world": "Dünya",
+    "art": "Sanat",
+    "live_now": "Şu An Canlı"
+  },
+  "create": {
+    "title": "Dünyayla paylaş",
+    "drop": "Video sürükle bırak ya da seç",
+    "or": "veya",
+    "url_input": "Video URL'si yapıştır",
+    "content_title": "Başlık",
+    "description": "Açıklama (isteğe bağlı)",
+    "category": "Kategori",
+    "live_toggle": "Canlı Etkileşim",
+    "live_desc": "İzleyiciler AI ile seninle konuşabilir",
+    "publish": "Yayınla",
+    "pending_notice": "İçeriğin incelendikten sonra yayına girecek.",
+    "success": "İçeriğin incelemeye alındı!",
+    "mobile_notice": "İçerik oluşturmak için masaüstünü kullan."
+  },
+  "universe": {
+    "title": "Senin Evrenin",
+    "twin_card": "AI İkizin",
+    "talk_btn": "ile Konuş",
+    "interactions": "konuşma",
+    "skills": "beceri",
+    "connections": "bağlantı",
+    "achievements": "Başarılarım",
+    "my_content": "İçeriklerim",
+    "no_content": "Henüz içerik yüklemedin.",
+    "perspective_score": "Perspektif Skoru"
+  },
+  "connections": {
+    "title": "Takımyıldızın",
+    "subtitle": "Beraber deneyim yaşadığın insanlar.",
+    "shared": "ortak deneyim",
+    "no_connections": "Henüz bağlantın yok. LIVE etkileşime gir!"
+  },
+  "admin": {
+    "title": "AION Yönetim Paneli",
+    "dashboard": "Dashboard",
+    "content": "İçerikler",
+    "users": "Kullanıcılar",
+    "reports": "Raporlar",
+    "stats": "İstatistikler",
+    "pending": "Bekleyen",
+    "approved": "Onaylı",
+    "rejected": "Reddedildi",
+    "approve": "Onayla",
+    "reject": "Reddet",
+    "ban": "Yasakla",
+    "unban": "Yasağı Kaldır",
+    "reason_required": "Sebep zorunludur"
+  },
+  "errors": {
+    "required": "Bu alan zorunludur.",
+    "email_invalid": "Geçerli bir e-posta gir.",
+    "password_short": "Şifre en az 8 karakter olmalı.",
+    "username_taken": "Bu kullanıcı adı alınmış.",
+    "email_taken": "Bu e-posta zaten kayıtlı.",
+    "login_failed": "E-posta veya şifre hatalı.",
+    "banned": "Hesabın yasaklanmış.",
+    "network": "Bağlantı hatası. Tekrar dene.",
+    "generic": "Bir şeyler ters gitti."
+  },
+  "achievements": {
+    "unlocked": "Başarı Kazanıldı!"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Dil",
+    "theme": "Tema",
+    "notifications": "Bildirimler",
+    "privacy": "Gizlilik",
+    "account": "Hesap",
+    "delete_account": "Hesabı Sil",
+    "save": "Kaydet",
+    "saved": "Kaydedildi!"
+  },
+  "profile": {
+    "edit": "Profili Düzenle",
+    "followers": "takipçi",
+    "following": "takip",
+    "posts": "içerik"
+  }
+}
